@@ -5,7 +5,7 @@ second layers count too). In places a turn jumps onto the neighbouring sheet, 5.
 no sheet was found, 1.2 % is stretched, and on 9.3 % the number of the turn is in doubt. The last three are marked,
 node by node. Look at the spot in the scan before you build on it.
 
-In 20 windows drawn by lot a turn leaves its sheet or cuts a fold short 57 times on 252 cm of line. That is once every 4.4 cm, more often than on PHerc. 842 (every 5.1 cm), and 24 of the 57 places carry no mark.
+In 20 windows drawn by lot a turn leaves its sheet or cuts a fold short 57 times on 252 cm of line, and 24 of the 57 places carry no mark. The list is far from complete: after a later search I expect about 110 such places on these lines (80 to 240), one every 2 cm or so.
 
 ![Turn 31 of PHerc. 332, left the papyrus in the scan, right the same place with the output of the ink model](figures/rows.jpg)
 
@@ -88,9 +88,11 @@ same windows: where does a line stay 19 um or more away from all papyrus for 0.3
 | runs off the papyrus, measured | 227 |
 | line in these runs | 10.3 cm |
 
-So there is a jump or a fold cut short about every 4.4 cm. On PHerc. 842 it was one every 5.1 cm, so this scroll came out worse. At 28 more places the papyrus is pressed so hard that no border between the sheets can be seen, those are not counted.
+That is one every 4.4 cm on the list. Counted the same way it was one every 5.1 cm on PHerc. 842, so this scroll came out worse. At 28 more places the papyrus is pressed so hard that no border between the sheets can be seen, those are not counted.
 One look does not find them all: the first had 38 of the 57 on its list, the second 36, and only 17 are on both lists. Then all 57 places were mixed with 30 others by lot and looked at a third time without the lists. 46 were a fault again, 5 could not be told and 6 were none, and one of the 30 was a fault that both looks had missed.
-If each look misses by chance, that makes about 66 to 80 (the lower number leaves out 8 places that were decided in the second look after the total of the first was known), but with so few in common this number is rough. `by_lot.csv` has every place with its coordinates in the scan. Somebody else may count a few more or less.
+If each look misses by chance, the two lists alone make that about 66 to 80, and this is what stood here at first. It was too low.
+On 26 December two programs that do not know the lists searched the same lines, one by the scan and the winding model, one by the direction of the fibres. At 20 places both pointed at something that no look had marked. These 20 were mixed with 37 others and looked at twice more without names. At 4 of the 20 both looks saw a jump, at 6 more one of them saw a jump or a cut fold. Of 20 places drawn by lot none was a fault for both and 3 for one. The two programs together had found only 6 of the 57, so most of what they do not find is missing on the list as well. That makes about 110 jumps and cut folds on the 252 cm, and the margin is wide (80 to 240). `by_lot_search.csv` has the 20 places with both answers.
+`by_lot.csv` has every place with its coordinates in the scan. Somebody else may count a few more or less.
 
 **My own tests.** They are quick and they are mine, so read them with care.
 
@@ -152,6 +154,7 @@ Thank you all. Your public code and pictures helped me to see where mine goes wr
 | `ink/` | the ink map alone, same size |
 | `turns.csv` | area, first and last plane, marks and second layers of every turn |
 | `by_lot.csv` | the 57 jumps and cut folds in the 20 windows drawn by lot: place in the scan, which look found it, whether it is still in this version and whether the set marks it (the nearest grid point is marked, or one within 0.15 mm) |
+| `by_lot_search.csv` | the 20 places of the later search in the same windows: window, turn, place in the scan (level 0), what each of the two looks saw |
 | `locate.py`, `centre.csv` | which turns a point or a segment lies on, and the centre line it uses for the winding number |
 
 All sheets lie upright (high z is the bottom of the scroll) and are seen from the inner side.
