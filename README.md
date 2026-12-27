@@ -61,6 +61,9 @@ plane in the middle of the scroll. 23 of them are of the second kind. The longes
   [below](#how-i-measured).
 - **What is missing.** 15 % of the papyrus has no turn within 77 um, 14 % no second layer either. That was measured on 16 planes over the
   whole height, papyrus is every voxel above the Otsu level of the scan, without what holds the scroll.
+- **Where the numbers don't hold.** On the innermost turns, 1 to 13, they're one too low below plane 27,200: a sheet that is turn 5 above it is turn 4 further
+  down. Of 103 places where a hand traced line crosses that plane only 5 keep their number. On turns 39 to 49 they're one too low above plane 32,000, on
+  the last 4 mm. On the other turns the team's fibres keep their number from plane 4,000 up. The next version mends both.
 - **Marks.** `mark.tif` in every mesh folder: 1 found on papyrus (84 % of the area), 2 over a hole (5.1 %), 3 stretched more than
   1.5 times (1.2 %), 4 the number is in doubt (9.3 %): the winding model contradicts it, or the place lies beside a cut
   or where the surface slants across the layers.
