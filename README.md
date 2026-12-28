@@ -1,6 +1,6 @@
-# VOLUTA PHerc. 332: an automatic unrolling, 62 turns with ink, first pass
+# VOLUTA PHerc. 332: 62 turns with ink, first pass
 
-**This is a first automatic pass, not a finished scroll.** 15 % of the papyrus is on none of the turns (14 % when the smaller
+**This is a first pass, not a finished scroll.** 15 % of the papyrus is on none of the turns (14 % when the smaller
 second layers count too). In places a turn jumps onto the neighbouring sheet, 5.1 % of the surface runs over holes where
 no sheet was found, 1.2 % is stretched, and on 9.3 % the number of the turn is in doubt. The last three are marked,
 node by node. Look at the spot in the scan before you build on it.
@@ -134,7 +134,6 @@ middle and 0.47 at the lowest, and none fits better anywhere else.
 - **Find out where your own segment lies.** `python locate.py turns my_segment` lists the turns it lies on, so you see if it changes
   sheet on the way. `python locate.py turns 18186 5018 8411` does the same for one point, and `--csv numbers.csv` writes a winding number for every
   node. Two pieces of one sheet fit together, two sheets on top of each other differ by one.
-- **Tell me where it jumps.** Open an issue with the place, and I will mend it in the next version.
 
 The meshes alone are in the [release](https://github.com/AndreasHad04/voluta-pherc0332/releases/latest) as two zips.
 
