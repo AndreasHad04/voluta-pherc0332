@@ -1,58 +1,42 @@
 window,turn,kind,z,y,x,found_by_look,in_this_version,marked
-0,t046,jump,14710,11538,9466,both,yes,yes
-3,t009,jump,5998,8614,7426,both,yes,yes
-3,t021,jump,5998,7654,6498,both,yes,no
-8,t034,fold cut short,20134,5678,6258,both,yes,yes
-10,t032,fold cut short,4146,8410,5170,both,yes,yes
-10,t046,jump,4146,7794,3902,both,yes,yes
-10,t049,jump,4146,7278,4330,both,yes,yes
-10,t056,jump,4146,8962,3818,both,yes,yes
-11,t003,fold cut short,5906,7802,8478,both,yes,no
-13,t007,jump,10418,8618,8942,both,yes,no
-13,t012,fold cut short,10418,8750,9462,both,yes,yes
-14,t040,jump,15386,10302,5698,both,yes,yes
-15,t003,fold cut short,22338,8298,7794,both,yes,yes
-18,t042,fold cut short,20594,8074,11722,both,yes,yes
-18,t047,fold cut short,20594,7386,12698,both,yes,no
-18,t054,jump,20594,7274,13202,both,yes,yes
-19,t046,fold cut short,7494,7626,12122,both,yes,yes
-1,t050,jump,33062,11466,7662,1,yes,no
-3,t008,fold cut short,5998,7722,8046,1,yes,no
-3,t008,jump,5998,8266,7570,1,yes,no
-3,t012,jump,5998,7910,7234,1,yes,no
-5,t043,jump,24118,5122,7754,1,yes,yes
-6,t023,fold cut short,7450,10274,7566,1,yes,yes
-6,t030,jump,7450,10910,7798,1,yes,no
-6,t040,jump,7450,11422,7842,1,yes,no
-7,t052,jump,31934,4286,10934,1,yes,yes
-7,t052,fold cut short,31934,4534,11310,1,yes,no
-11,t007,jump,5906,8146,7702,1,yes,no
-11,t012,jump,5906,7258,7938,1,yes,yes
-12,t048,jump,31210,11790,9462,1,yes,yes
-12,t048,jump,31210,11818,9326,1,yes,yes
-13,t004,fold cut short,10418,8150,8722,1,yes,yes
-13,t024,fold cut short,10418,8278,10582,1,yes,no
-13,t026,fold cut short,10418,8746,10602,1,yes,no
-14,t044,jump,15386,10866,6038,1,yes,no
-15,t004,fold cut short,22338,7502,7826,1,yes,no
-15,t012,jump,22338,7326,6958,1,yes,yes
-19,t038,fold cut short,7494,8594,11794,1,yes,yes
-0,t039,fold cut short,14710,11194,8182,2,yes,yes
-0,t047,jump,14710,11566,9462,2,yes,yes
-0,t048,jump,14710,11590,9450,2,yes,no
-8,t048,fold cut short,20134,4998,7722,2,yes,no
-11,t009,fold cut short,5906,8078,7454,2,yes,no
-12,t048,jump,31210,11762,9354,2,yes,yes
-12,t059,jump,31210,12750,9250,2,yes,yes
-13,t006,jump,10418,7902,8946,2,yes,no
-13,t007,jump,10418,8954,8774,2,yes,no
-13,t008,jump,10418,8754,8958,2,yes,no
-13,t008,jump,10418,9046,8826,2,yes,yes
-13,t012,jump,10418,8322,9462,2,yes,yes
-13,t013,jump,10418,8158,9502,2,yes,yes
-14,t040,jump,15386,10202,5630,2,yes,yes
-14,t040,jump,15386,10414,5806,2,yes,yes
-16,t028,jump,15178,10686,7798,2,yes,yes
-16,t046,jump,15178,11114,6314,2,yes,yes
-18,t050,jump,20594,7890,12530,2,yes,no
-19,t041,fold cut short,7494,8678,12038,2,yes,no
+0,t045,jump,32966,10290,11464,2,yes,yes
+0,t045,jump,32966,10342,11371,1,yes,yes
+0,t045,jump,32966,10531,11169,both,yes,yes
+1,t021,jump,5230,8929,10370,2,yes,yes
+1,t022,jump,5230,8750,10547,2,yes,no
+1,t024,jump,5230,9395,10289,1,yes,yes
+1,t033,fold,5230,10169,10453,both,yes,yes
+2,t019,jump,4998,6646,9267,2,yes,no
+2,t046,jump,4998,5133,8520,2,yes,yes
+2,t047,jump,4998,4921,8949,2,yes,yes
+3,t044,jump,23246,11249,9377,1,yes,no
+3,t050,fold,23246,11810,8515,both,yes,yes
+3,t053,jump,23246,12134,7982,1,yes,yes
+3,t053,jump,23246,12143,8061,2,yes,yes
+5,t023,jump,17942,9037,5742,1,yes,yes
+5,t046,jump,17942,9775,4814,both,yes,yes
+5,t052,jump,17942,9542,4415,2,yes,yes
+7,t007,jump,6486,8408,9062,2,yes,yes
+8,t042,jump,21866,6446,4549,2,yes,yes
+9,t030,jump,7898,6056,10132,random place,yes,yes
+11,t027,jump,5074,8074,5613,random place,yes,no
+11,t044,jump,5074,6698,5888,1,yes,no
+12,t003,fold,22146,7742,7532,2,yes,yes
+13,t002,fold,21234,7747,7683,1,yes,yes
+13,t002,fold,21234,7839,7644,2,yes,yes
+13,t023,jump,21234,6851,6222,both,yes,yes
+13,t027,jump,21234,6015,7096,search program,yes,yes
+13,t030,jump,21234,6437,6041,both,yes,yes
+15,t010,jump,13186,8217,7139,2,yes,no
+15,t022,jump,13186,7782,6106,both,yes,no
+15,t024,jump,13186,6755,7261,random place,yes,no
+15,t024,fold,13186,8020,5538,2,yes,no
+15,t037,fold,13186,6940,5714,2,yes,yes
+16,t039,fold,10870,7534,4162,2,yes,yes
+16,t041,jump,10870,7323,3979,2,yes,yes
+17,t058,jump,6066,11404,5693,2,yes,yes
+18,t033,fold,21490,7149,11110,2,yes,yes
+18,t038,fold,21490,7341,11596,2,yes,yes
+18,t038,fold,21490,7412,11641,1,yes,yes
+18,t046,jump,21490,8336,11955,both,yes,yes
+18,t046,jump,21490,8507,11860,1,yes,yes
