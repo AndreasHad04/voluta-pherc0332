@@ -2,6 +2,6 @@
 
 **https://andreashad04.github.io/voluta-pherc0332/**
 
-62 turns of a closed Herculaneum scroll side by side. A first pass, not finished: 15 % of the papyrus is missing
+62 turns of a closed Herculaneum scroll side by side. A first pass, not finished: 15 to 16 % of the papyrus is missing
 and in places a turn jumps onto the next sheet. Zoom in, click for the place in the scan.
 Meshes, method, numbers and limits: https://github.com/AndreasHad04/voluta-pherc0332

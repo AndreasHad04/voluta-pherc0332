@@ -341,6 +341,7 @@ float d1 = max(dot(N, L1), 0.), d2 = max(dot(N, L2), 0.), rim = pow(1. - max(dot
     return { c, m, n, mark: u.subarray(6 * s) }
   })().catch(() => { delete finer[t];
   return null })
+  const SAYS = { 3: '. The sheet is stretched here', 4: '. The number of the turn is in doubt here', 5: '. The surface steps across the layers here, very likely onto another sheet', 6: '. The scan shows no papyrus here' };
   const exactly = async m => { const g = await every(m.turn);
   scan ||= await fetch(`${base}turns.json`).then(r => r.json()).catch(() => null)
   if (!g || !scan || g.m !== m.size[0] || g.n !== m.size[1]) return null
@@ -348,20 +349,23 @@ float d1 = max(dot(N, L1), 0.), d2 = max(dot(N, L2), 0.), rim = pow(1. - max(dot
   if (!four.length) { let best = [];                  // a hole: the nearest node of the turn that has papyrus
   for (let a = Math.max(0, i - 20); a < Math.min(g.m, i + 21); a++) for (let b = Math.max(0, j - 20); b < Math.min(g.n, j + 21); b++) { const d = Math.hypot(a - m.at[0], b - m.at[1]);
   if (g.mark[a * g.n + b] && !(best[2] <= d)) best = [a, b, d] }
-  if (!best.length) return null
+  if (!best.length) return { far: true }              // nothing within 20 grid points
   const k = 3 * (best[0] * g.n + best[1]);
   return Object.assign([0, 1, 2].map(q => Math.round(g.c[k + q] * (scan.mul || 1) + (scan.off || 0))), { hole: true }) }
   const all = four.length === 4 ? four : [[...four.sort((a, b) => b[2] - a[2])[0].slice(0, 2), 1]], p = [0, 1, 2].map(q => all.reduce((s, [a, b, w]) => s + w * g.c[3 * (a * g.n + b) + q], 0));
-  return p.map(v => Math.round(v * (scan.mul || 1) + (scan.off || 0))) }
+  return Object.assign(p.map(v => Math.round(v * (scan.mul || 1) + (scan.off || 0))), { over: all.some(([a, b]) => g.mark[a * g.n + b] === 2), says: SAYS[(([a, b]) => g.mark[a * g.n + b])([...four].sort((a, b) => b[2] - a[2])[0])] }) }
   const card = (e, m) => { const k = $('card');
   if (!m) { k.hidden = true;
   return } k.hidden = false;
-  k.querySelector('b').textContent = `Turn ${m.turn}`;
+  const low = (P.low || []).some(([a, b, z]) => m.turn >= a && m.turn <= b && m.z < z);
+  k.querySelector('b').textContent = low ? `Lower part, not turn ${m.turn}` : `Turn ${m.turn}`;
   const mine = ++clicks, link = () => `${P.page || '../'}#z=${m.z}&y=${m.y}&x=${m.x}&zoom=60&ink=85&turn=${m.turn}`;
-  k.querySelector('span').textContent = `about z ${m.z}  y ${m.y}  x ${m.x}`;
-  exactly(m).then(q => { if (!q || mine !== clicks) return
+  k.querySelector('span').textContent = `about z ${m.z}  y ${m.y}  x ${m.x}${low ? '. The sheets down here belong to other turns' : ''}`;
+  if (!low) exactly(m).then(q => { if (!q || mine !== clicks) return
+  if (q.far) { k.querySelector('span').textContent = `A big hole, only roughly z ${m.z}  y ${m.y}  x ${m.x}`;
+  return }
   [m.z, m.y, m.x] = q;
-  k.querySelector('span').textContent = `${q.hole ? 'A hole. Its nearest edge: ' : ''}z ${m.z}  y ${m.y}  x ${m.x}`;
+  k.querySelector('span').textContent = `${q.hole ? 'A hole. Its nearest edge: ' : q.over ? 'The surface bridges a hole here: ' : ''}z ${m.z}  y ${m.y}  x ${m.x}${!q.hole && !q.over && q.says || ''}`;
   k.querySelector('a').href = link() });
   k.querySelector('a').href = `${link()}&about=1`;
   k.style.left = lim(e.clientX + 12, 8, innerWidth - 236) + 'px';
