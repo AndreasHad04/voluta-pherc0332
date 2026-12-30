@@ -56,7 +56,11 @@ Two layers lie double beside the joint. They keep the numbers 12 and 13 and are 
 
 Of the traced fibres that change by this, the placed length that keeps its number within a quarter turn went from 64.9 to 69.0 %. I moved the border 750 planes higher than my table had it, because fibres that run around at planes 27,050 to 27,630 keep one number only then. All of turns 1 to 13 at planes 26,900 to 28,200 has mark 4, and so has a strip beside the joint.
 
-**Where numbers are still wrong.** A fibre stays in one sheet, so it shows where a number slips on the way up. On turns 35 to 46 the middle one of up to 12 traced fibres stands up to 1.2 of a turn too low above plane 30,500, on turns 55 to 62 it's up to 1.0 above plane 28,000 (9 fibres). Turns 47 to 54 keep theirs. The fibres don't show the border at every angle, so I did not change the numbers there. All of it has mark 4, 28 and 32 cm2. From plane 4,000 to 26,000 the middle fibre of every group of turns stays within 0.3 of a turn.
+**Where numbers are wrong.** The team has given 24,452 points on 194 traced fibres the number of their winding, counted through the whole scroll ([anchors](https://dl.ash2txt.org/datasets/spiral_datasets/PHerc0332/20251211183505/anchors/)). 98.5% of them have one of my turns within 144 µm, the middle distance is 17 µm. I took the nearest turn and compared the numbers, with one constant for the whole scroll because the two counts begin at different places.
+
+Below plane 30,500, turns 1 to 42 have the same number at 84% of 13,441 points and are at most one off at 99%. Further out my count loses a turn at 44, a second one at 47 and a third one at 54. On turns 44 to 62 3% of 9,682 points (110 fibres, all planes) have the same number. With 1, 2 and 3 added it's 66%, and 97% are at most one off. A second program, with the plain nearest point and the number from the angle, has 84%, 3% and 67%. `number_to_add.csv` has it turn by turn, below plane 30,500. [TurnLinks](https://github.com/marttibot/turnlinks) had measured it before me. I looked at two places in the scan (planes 14,937 and 15,185, turns 41 to 43), and at both there's a sheet between two of my turns with none of mine on it.
+
+Above plane 30,500 turns 35 to 43 mostly have a number that's too low, by one in the middle. The traced fibres don't show the border at every angle, so I didn't change the numbers there. That part has 20 cm², all of it is marked, 79% with 4. Of the 674 cm² on turns 44 to 62 only 122 have it, so `PHerc0332_turns_sure.zip` has these numbers too.
 
 ## The marks
 

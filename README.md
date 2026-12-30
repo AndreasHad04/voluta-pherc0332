@@ -28,7 +28,8 @@ Each turn is a folder in `turns/`, as tifxyz for VC3D with a point every 64 voxe
 ## How good is it?
 
 - **In 20 random windows.** Checked line by line, twice. On 292 cm of line there are 41 places where a turn jumps to another sheet or cuts a fold short, 9 of them without a mark. That's one every 7 cm or so. The true number is a good deal higher: 3 of 18 random places that I hadn't called were faults too. With mark 1 alone it's 9 on 219 cm.
-- **Numbers at the high planes.** Above plane 30,500 turns 35 to 46 and above plane 28,000 turns 55 to 62 mostly have a number that's one too low. Traced fibres show it, but not where it begins, so all of it has mark 4.
+- **Turn numbers from 44 outwards are too low**, on 674 of the 1,616 cm². The team has numbered 194 of its traced fibres here. Up to turn 42 83 to 84% of their points have the same number as my turn, and 99% are at most one off. On turns 44 to 62 it's only 3%. Add 1 on turns 44 to 46, 2 on 47 to 53 and 3 on 54 to 62, then it's about two thirds, and 97% are at most one off. Only a part of it has mark 4. [`number_to_add.csv`](number_to_add.csv) has every turn.
+- **Numbers at the high planes.** Above plane 30,500 turns 35 to 43 mostly have a number that's too low, by one in the middle. All of that is marked, most of it with 4.
 - **Two turns on one sheet.** 7.3% of the points have the next turn nearer than 48 µm, before it was 4.7%.
 - **Pieces.** Turns 58 to 62 are only pieces, turns 48 to 57 have a gap near the lower edge.
 - **The ink** comes from a model, and no papyrologist has looked at it. On turns 28 to 30 and 49 it draws dark dashes along the fibres that don't look like writing. 19 fields are only dark, without letters (`ink_dark_fields.csv`).
