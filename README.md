@@ -32,7 +32,7 @@ Each turn is a folder in `turns/`, as tifxyz for VC3D with a point every 64 voxe
 - **Numbers at the high planes.** Above plane 30,500 turns 35 to 43 mostly have a number that's too low, by one in the middle. All of that is marked, most of it with 4.
 - **Two turns on one sheet.** 7.3% of the points have the next turn nearer than 48 µm, before it was 4.7%.
 - **Pieces.** Turns 58 to 62 are only pieces, turns 48 to 57 have a gap near the lower edge.
-- **The ink** comes from a model, and no papyrologist has looked at it. On turns 28 to 30 and 49 it draws dark dashes along the fibres that don't look like writing. 19 fields are only dark, without letters (`ink_dark_fields.csv`).
+- **The ink** comes from a model. On turns 28 to 30 and 49 it draws dark dashes along the fibres that don't look like writing. 19 fields are only dark, without letters (`ink_dark_fields.csv`).
 
 ## More
 

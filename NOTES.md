@@ -105,7 +105,7 @@ What goes in besides the scan are the winding model, the centre line of the scro
 | 1.1, second sample | 41.4 % | 27.9 % | 22.5 % | 15.3 % |
 
 - **The numbers of the turns** grow outwards by one and start at 1. They are names and not a count from the centre, the first one is only the innermost sheet I found.
-- **Ink.** The ink comes from a model. It is not a reading, it also marks some fibres and cracks, and no papyrologist has looked at it.
+- **Ink.** The ink comes from a model. It also marks some fibres and cracks.
 
 ## How I measured
 
