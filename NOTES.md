@@ -1,6 +1,6 @@
 # Notes on VOLUTA PHerc. 332, version 1.1: how it was made and what I measured
 
-**This is a first pass, not a finished scroll.** 15 to 16 % of the papyrus is on none of the turns, that means none within 77 um. Within 50 um it's 28 to 29 %. In places a turn jumps onto the neighbouring sheet.
+**This isn't a finished scroll.** 15 to 16 % of the papyrus is on none of the turns, that means none within 77 um. Within 50 um it's 28 to 29 %. In places a turn jumps onto the neighbouring sheet.
 4.0 % of the surface runs over holes where no sheet was found, 0.8 % is stretched, on 16 % the number of the turn is in doubt, 2.3 % has the mark for a step across the layers and 1.9 % the mark for no papyrus.
 All of that is marked node by node. Look at the spot in the scan before you build on it.
 
@@ -11,7 +11,7 @@ The [README](README.md) is the short version, [METHOD.md](https://github.com/And
 *The whole strip in 4 rows, 2.4 m from the outermost turn (top left) to the core (bottom right), with the numbers of the turns. Below, the framed piece from near, 3.9 cm wide.
 In colour what this set doubts itself: violet lies over a hole, yellow is stretched, orange is where the number is in doubt, red is where the surface steps across the layers, and under white there's no papyrus. A place without colour can be wrong too. The dark strokes are the output of an ink model. Of turns 58 to 62 only pieces are left, and from turn 48 to 57 a gap comes back near the lower edge. On turns 28 to 30 and on turn 49 the ink model also lays dark dashes along the fibres that do not look like writing.*
 
-The strip in the browser, nothing to install: <https://andreashad04.github.io/voluta-pherc0332/>
+The strip in the browser: <https://andreashad04.github.io/voluta-pherc0332/>
 
 ## What changed since 1.0
 
@@ -101,7 +101,7 @@ What goes in besides the scan are the winding model, the centre line of the scro
 | 1.1, second sample | 41.4 % | 27.9 % | 22.5 % | 15.3 % |
 
 - **The numbers of the turns** grow outwards by one and start at 1. They are names and not a count from the centre, the first one is only the innermost sheet I found.
-- **Ink.** The ink is what a model sees. It is not a reading, it also marks some fibres and cracks, and no papyrologist has looked at it.
+- **Ink.** The ink comes from a model. It is not a reading, it also marks some fibres and cracks, and no papyrologist has looked at it.
 
 ## How I measured
 
@@ -131,7 +131,7 @@ These were mixed with 18 random places that neither pass had named and 12 jumps 
 38 of the 44 called places are faults, 1 is a line that changes to the other side of its own sheet, and 5 are fine. All 12 jumps made on purpose were seen, by both. At 55 more places the first two passes couldn't tell, those aren't counted.
 
 **It's more than that.** 4 pairs of these places lie less than .3 mm apart on one turn, one from each pass, and show the same fault. So the passes found 34 different ones. The first had 17 of them on its list and the second 28, 12 are on both. That means the first missed 16 and the second 5. (1 more came to the second pass through a search program.) If each misses by chance that makes 17 x 28 / 12, about 40 jumps and cut folds on these lines, 34 to 51 in nine of ten cases.
-That's too low. 3 of the 18 random places turned out to be faults too, and both fresh passes say so. They were drawn from 1,762 places that the first pass had listed for a closer look and then let go, so both passes miss the same kind of place. 18 places are too few for a number. If their share held for all the others it would be about 230 faults more, and anything from 70 to 520 fits. So take what's in the table as the least there is.
+That's too low. 3 of the 18 random places turned out to be faults too, and both fresh passes say so. They were drawn from 1,762 places that the first round had listed for a closer look and then let go, so both rounds miss the same kind of place. 18 places are too few for a number. If their share held for all the others it would be about 230 faults more, and anything from 70 to 520 fits. So take what's in the table as the least there is.
 
 **What that means when you use a turn.** The marks catch 32 of the 41. On mark 1 alone (`PHerc0332_turns_sure.zip`) it's 9 on 219 cm of line, one every 24 cm, on the marked rest 32 on 73 cm. But 2 of the 3 random ones carry no mark either. So mark 1 is the better part and not a clean one. On all marks together that's one every 7 cm or so, at least, so a long piece of a turn is hardly ever one sheet. Look at the scan at every spot you build on.
 

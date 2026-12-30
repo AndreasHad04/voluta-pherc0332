@@ -5,7 +5,7 @@
 
 **[Open the strip in your browser](https://andreashad04.github.io/voluta-pherc0332/)** or [roll it open](https://andreashad04.github.io/voluta-pherc0332/unroll/).
 
-This is a first pass over Scroll 3 from the public 2.4 µm scan (volume 20251211183505, places are z, y, x in its voxels). I unrolled it with two public models, winding model v3 by Sean Johnson and the team for the sheets and [Studio](https://huggingface.co/paranke/vesuvius-studio-multiscroll-cpt-20261023) by Priyank Aranke for the ink. It's 62 turns with 1,616 cm² (1,562 by full squares). Side by side they're 2.4 m long.
+I unrolled Scroll 3 from the public 2.4 µm scan (volume 20251211183505, places are z, y, x in its voxels). I unrolled it with two public models, winding model v3 by Sean Johnson and the team for the sheets and [Studio](https://huggingface.co/paranke/vesuvius-studio-multiscroll-cpt-20261023) by Priyank Aranke for the ink. It's 62 turns with 1,616 cm² (1,562 by full squares). Side by side they're 2.4 m long.
 
 15 to 16% of the papyrus is on none of my turns (none within 77 µm). With a stricter limit of 50 µm it's 28 to 29%. In many places a turn jumps to the sheet next to it, so look at the scan first.
 
@@ -31,7 +31,7 @@ Each turn is a folder in `turns/`, as tifxyz for VC3D with a point every 64 voxe
 - **Numbers at the high planes.** Above plane 30,500 turns 35 to 46 and above plane 28,000 turns 55 to 62 mostly have a number that's one too low. Traced fibres show it, but not where it begins, so all of it has mark 4.
 - **Two turns on one sheet.** 7.3% of the points have the next turn nearer than 48 µm, before it was 4.7%.
 - **Pieces.** Turns 58 to 62 are only pieces, turns 48 to 57 have a gap near the lower edge.
-- **The ink** is what a model sees, and no papyrologist has looked at it. On turns 28 to 30 and 49 it draws dark dashes along the fibres that don't look like writing. 19 fields are only dark, without letters (`ink_dark_fields.csv`).
+- **The ink** comes from a model, and no papyrologist has looked at it. On turns 28 to 30 and 49 it draws dark dashes along the fibres that don't look like writing. 19 fields are only dark, without letters (`ink_dark_fields.csv`).
 
 ## More
 
