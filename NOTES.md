@@ -58,7 +58,7 @@ Of the traced fibres that change by this, the placed length that keeps its numbe
 
 **Where numbers are wrong.** The team has given 24,452 points on 194 traced fibres the number of their winding, counted through the whole scroll ([anchors](https://dl.ash2txt.org/datasets/spiral_datasets/PHerc0332/20251211183505/anchors/)). 98.5% of them have one of my turns within 144 µm, the middle distance is 17 µm. I took the nearest turn and compared the numbers, with one constant for the whole scroll because the two counts begin at different places.
 
-Below plane 30,500, turns 1 to 42 have the same number at 84% of 13,441 points and are at most one off at 99%. Further out my count loses a turn at 44, a second one at 47 and a third one at 54. On turns 44 to 62 3% of 9,682 points (110 fibres, all planes) have the same number. With 1, 2 and 3 added it's 66%, and 97% are at most one off. A second program, with the plain nearest point and the number from the angle, has 84%, 3% and 67%. `number_to_add.csv` has it turn by turn, below plane 30,500. [TurnLinks](https://github.com/marttibot/turnlinks) had measured it before me. I looked at two places in the scan (planes 14,937 and 15,185, turns 41 to 43), and at both there's a sheet between two of my turns with none of mine on it.
+Below plane 30,500, turns 1 to 42 have the same number at 84% of 13,441 points and are at most one off at 99%. Further out my count loses a turn at 44, a second one at 47 and a third one at 54. On turns 44 to 62 3% of 9,682 points (110 fibres, all planes) have the same number. With 1, 2 and 3 added it's 66%, and 97% are at most one off. A second program, with the plain nearest point and the number from the angle, has 84%, 3% and 67%. `number_to_add.csv` has it turn by turn, below plane 30,500. [TurnLinks](https://github.com/marttibot/turnlinks) had measured it before me. At two places in the scan (planes 14,937 and 15,185, turns 41 to 43) there's a sheet between two of my turns with none of mine on it.
 
 Above plane 30,500 turns 35 to 43 mostly have a number that's too low, by one in the middle. The traced fibres don't show the border at every angle, so I didn't change the numbers there. That part has 20 cm², all of it is marked, 79% with 4. Of the 674 cm² on turns 44 to 62 only 122 have it, so `PHerc0332_turns_sure.zip` has these numbers too.
 
@@ -84,7 +84,7 @@ What went out: 8.6 cm2 where the public scan holds nothing at all, 14.6 cm2 on t
 4. **The move**, the numbers and the marks as told above.
 5. **Ink.** The public Studio ink model reads the layers around every turn, with the same settings as in 1.0. I took out thin rings and lines that it draws at specks where the scan has no data, nothing else was edited. The pictures have it at 38 um a pixel, `PHerc0332_ink.zip` in the release has it as it was read, at 9.6 um a pixel.
 
-What goes in besides the scan are the winding model, the centre line of the scroll, set by hand, that the Vesuvius Challenge publishes, and the traced fibres of the two other scrolls. The code follows under MIT in January 2027.
+What goes in besides the scan are the winding model, the centre line of the scroll that the Vesuvius Challenge publishes, and the traced fibres of the two other scrolls. The code follows under MIT in January 2027.
 
 ## What came out
 
@@ -119,23 +119,23 @@ there. With the lines turned by a quarter round the centre, as a control, the ri
 
 **The ink on the old and the new surface.** The points moved by a part of the thickness of a sheet, so the model sees other layers. On 2728 windows of 5 x 5 mm the two maps have a correlation of 0.86, with one of them moved by 5 mm it's 0.04. 65 % of the strongest 2 % are the same. The strongest strokes stand 73 grey levels above their surroundings, on the old surface it was 73, and 3.4 % of the area is over the middle of the scale, before 3.5 %.
 
-**Random windows.** The seed (2812332) was written down first, then 20 windows of 5 x 5 mm were drawn at random on the turns of this version. Every line in them was followed from edge to edge, 684 lines with 292 cm. It took two separate passes, and the second one didn't get the list of the first. Together they called 44 places.
-These were mixed with 18 random places that neither pass had named and 12 jumps made on purpose. Two fresh passes judged all 74, across the scroll and along it, and weren't told which was which. A fault is a place that at least one of these two calls one.
+**Random windows.** The seed (2812332) was written down first, then 20 windows of 5 x 5 mm were drawn at random on the turns of this version. Every line in them was followed from edge to edge, 684 lines with 292 cm. It was done twice, the second time without the list of the first. Together that gave 44 places.
+These were mixed with 18 random places that neither list had and 12 jumps made on purpose. All 74 were judged twice more, across the scroll and along it, without a word on which was which. A fault is a place that at least one of these two calls one.
 
 | | |
 |---|---|
 | line followed | 292 cm |
 | jumps onto a neighbouring sheet | 30 |
 | folds cut short | 11 |
-| called a fault by both of the fresh passes | 35 of the 41 |
+| called a fault both times | 35 of the 41 |
 | without a mark | 9 |
 | runs beside the papyrus, measured on the scan | 260 |
 | line in these runs | 13.4 cm |
 
 38 of the 44 called places are faults, 1 is a line that changes to the other side of its own sheet, and 5 are fine. All 12 jumps made on purpose were seen, by both. At 55 more places the first two passes couldn't tell, those aren't counted.
 
-**It's more than that.** 4 pairs of these places lie less than .3 mm apart on one turn, one from each pass, and show the same fault. So the passes found 34 different ones. The first had 17 of them on its list and the second 28, 12 are on both. That means the first missed 16 and the second 5. (1 more came to the second pass through a search program.) If each misses by chance that makes 17 x 28 / 12, about 40 jumps and cut folds on these lines, 34 to 51 in nine of ten cases.
-That's too low. 3 of the 18 random places turned out to be faults too, and both fresh passes say so. They were drawn from 1,762 places that the first round had listed for a closer look and then let go, so both rounds miss the same kind of place. 18 places are too few for a number. If their share held for all the others it would be about 230 faults more, and anything from 70 to 520 fits. So take what's in the table as the least there is.
+**It's more than that.** 4 pairs of these places lie less than .3 mm apart on one turn, one from each pass, and show the same fault. So the passes found 34 different ones. The first had 17 of them on its list and the second 28, 12 are on both. That means the first missed 16 and the second 5. (1 more came to the second list through a search program.) If each misses by chance that makes 17 x 28 / 12, about 40 jumps and cut folds on these lines, 34 to 51 in nine of ten cases.
+That's too low. 3 of the 18 random places turned out to be faults too, and both of the later calls say so. They were drawn from 1,762 places that the first round had listed for a closer look and then let go, so both rounds miss the same kind of place. 18 places are too few for a number. If their share held for all the others it would be about 230 faults more, and anything from 70 to 520 fits. So take what's in the table as the least there is.
 
 **What that means when you use a turn.** The marks catch 32 of the 41. On mark 1 alone (`PHerc0332_turns_sure.zip`) it's 9 on 219 cm of line, one every 24 cm, on the marked rest 32 on 73 cm. But 2 of the 3 random ones carry no mark either. So mark 1 is the better part and not a clean one. On all marks together that's one every 7 cm or so, at least, so a long piece of a turn is hardly ever one sheet. Look at the scan at every spot you build on.
 
